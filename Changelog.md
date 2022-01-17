@@ -1,48 +1,38 @@
 #  v1.1.0
-* New Player Screen
-* Faster song loading
-* Added downloads tag editing
-* Added new trending search screen
-* Added Adaptive app icon
-* Added Artist and Genre Radios
-* Added Pre-download check
-* Added backup & Restore
-* Added cache data management
-* Added playback speed controls
-* Added New Amoled Theme Settings
-* Added landscape mode support
-* Added Autoplay and Song Recommendations
-* Added option to remember download option
-* Added option to like radio stations
-* Added gestures to album art in-play screen
-> * Tap: Play/Pause
-> * Double Tap: Lyrics
-> * Long Press: Add to Playlist
-> * Swipe up/down: Volume Controls
-> * Swipe Left/Right: Skip Song
-* Added JioSaavn links (tap to open the app) support
-* Added preference selection option during app start
-* Added MediaStore for My Music section (faster loading)
-* Added Link sharing support (Share song, album, playlist links directly from app)
-* Added top charts and new music videos in YouTube Section
-* Added support for other audio formats (Almost everything supported by your device)
-* Added option to ignore songs with length smaller than a specific length
-* Fixed a few issues in light theme
-* Fixed issue with playlists without subtitle
-* Fixed issue with volume changing back to default
-* Fixed issue with search bars not showing the entered text
-* Fixed issue with tag editing not working in Android 11
-* Fixed issue with corrupted database causing app not to start
-* Fixed issue with some playlists resulting in white screen on the homepage
-* Fixed issue with music not playing in some devices (Turn off Use Equalizer from app settings)
-* Fixed Issue with songs creating nested folders when 'Save album songs in same folder' was turned on
-* Back on home screen no longer exits the app
-* Changed status bar colour to transparent
-* Changed notification icons
-* Directly Open App & Play Offline Songs from File Manager
-* Last session now loaded by default on app start
-* Last session songs can now be removed individually
-* Removed FFmpeg (Reduced App Size)
-* Removed animations from Home Screen transitions
-* Replaced Now Playing draggable sheet with dialogue sheet
-* Reduced snack bar duration as well as numbers (No more annoying snack bars) and much more
+* Added haptic feedback for a few gestures
+* Added PlayNext, AddToQueue, AddToPlaylist, etc to the YouTube section
+* Added text animation to overflowed text in the player screen
+* Added Auto backup feature
+* Added restore option in login Screen itself. (No need to enter the name and all and then restore)
+* Added option to copy song titles on long press
+* Changed youtube search bar (live search supported now)
+* Fixed issue with backup when storage permissions weren't given
+* Removed need for app restart after restore. (It should work fine as far as I have tested if something doesn't work properly then just restart once)
+* Fixed issue with home screen images changing size a little bit after the image is loaded
+* Fixed issue with some artist images having different size
+* Fixed issue with space when "City Hots" was not available
+* Added option to blacklist home sections
+* Added album/artist/genre tabs to offline section
+* Fixed issue with music artworks not showing inside offline playlists
+* YouTube playlists now load all songs inside playlist (continuous playback)
+* Changed background dominant colour settings (Only dark colours will be shown now, no light colours)
+* Fixed some colour issues in light mode
+* Fixed issue with share showing null from albums/playlists in search results
+* Fixed issue with remove from playlist not working for online playlists
+* Added popular, date and name filter to top artist songs
+* Added latest release, featured & dedicated playlists and similar artists to the artist section
+* Added option to like artists, save top songs to the playlist and download all top artist songs
+* Improved performance
+* Added shuffle and play button to playlists
+* Added view album to song tiles
+* Upgraded compile SDK to 31 (Android 12)
+* View all in songs/albums/playlists is no longer limited to 50/20 results respectively. More results are fetched when you reach at end of the list.
+* Changed design of "Now Playing section" (the one at bottom of the player screen). Added few gestures and better gesture control.
+* Fixed issue with lyrics keep loading even if not available.
+* Fixed issue with "sleep after N songs" not working
+* Shifted offline playlists to songs section
+* Changed sorting in online playlists
+* Fixed issue with some albums, not opening (showing no results found)
+* Added Spanish, German and Tamil language support
+* Added view artist section
+* Added option to include/exclude folders
