@@ -1,4 +1,4 @@
-#  v1.11.0
+#  v1.1.0
 * New Player Screen
 * Faster song loading
 * Added downloads tag editing
