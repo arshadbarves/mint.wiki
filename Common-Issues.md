@@ -5,17 +5,17 @@ Home Screen not showing anything or keeps loading or no images are shown or show
 ## Solution:
 If you are using any VPN, Ad-blocker or anything else that might restrict the app's network access then turn it off or allow the app through it. Or you can allow the app to access the following domains:
 
-`JioSaavn
-*.cdnsrv.jio.com
-*.saavncdn.com
-www.jiosaavn.com
-Spotify
-www.spotifycharts.com
-i.scdn.co
-Google
-*.googlevideo.com
-*.youtube.com
-*.firebaseio.com`
+    JioSaavn
+    *.cdnsrv.jio.com
+    *.saavncdn.com
+    www.jiosaavn.com
+    Spotify
+    www.spotifycharts.com
+    i.scdn.co
+    Google
+    *.googlevideo.com
+    *.youtube.com
+    *.firebaseio.com
 # Issue #2:
 Spotify Charts always showing "Error: Service Unavailable"
 
